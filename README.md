@@ -6,6 +6,11 @@
 </p>
 
 <p align="center">
+  <b>This Skill only for Meta Muse</b><br>
+  <sub>No ChatGPT • No Claude</sub>
+</p>
+
+<p align="center">
   <a href="Skill.md"><img alt="Outreach skill" src="https://img.shields.io/badge/skill-Cold--Reach-2563eb?style=flat-square"></a>
   <img alt="Instagram outreach" src="https://img.shields.io/badge/channel-Instagram-e1306c?style=flat-square">
   <img alt="Approval required" src="https://img.shields.io/badge/sends-user%20approved-16a34a?style=flat-square">
